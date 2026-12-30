@@ -108,13 +108,13 @@ function Hero({ onNavigate }) {
       <div className="hero-content">
         <div className="eyebrow">
           <span className="status-dot" />
-          ASPIRING SECURITY ENGINEER
+          성장하는 사이버 보안 전문가
         </div>
         {/* !!!이 부분 처리!!! */}
         <h1>
-          Securing Networks.
+          끈임없이 도전합니다
           <br />
-          <span>Protecting Systems.</span>
+          <span>끈질기게 파고듭니다.</span>
         </h1>
 
         <h2>{profile.name} <small>/ {profile.englishName}</small></h2>
@@ -127,6 +127,7 @@ function Hero({ onNavigate }) {
           <span>취약점 분석</span>
           <span>보안 컨설팅</span>
           <span>인프라 보안</span>
+          <span>보안 엔지니어링</span>
         </div>
 
         <div className="hero-actions">
@@ -134,7 +135,7 @@ function Hero({ onNavigate }) {
             className="primary-button"
             onClick={() => onNavigate("projects")}
           >
-            Explore Projects <ArrowUpRight size={17} />
+            프로젝트 목록 <ArrowUpRight size={17} />
           </button>
 
           <button
@@ -151,13 +152,13 @@ function Hero({ onNavigate }) {
           <ShieldCheck size={100} strokeWidth={1} />
         </div>
         <div className="visual-label">
-          <span>SECURITY</span>
+          {/* <span></span> */}
           <strong>01 / 07</strong>
         </div>
       </div>
 
       <div className="scroll-indicator">
-        SCROLL TO EXPLORE <ChevronDown size={16} />
+        스크롤을 내려주세요 <ChevronDown size={16} />
       </div>
     </section>
   );
@@ -168,17 +169,17 @@ function About() {
     <section id="about" className="section">
       <SectionTitle
         number="01"
-        title="자기소개"
+        title="introduction"
         subtitle="My background, experiences and direction."
       />
 
       <div className="about-grid">
         <div className="about-main">
-          <span className="small-label">INTRODUCTION</span>
+          <span className="small-label"></span>
           <h3>
-            새로운 분야에 도전하며
+            끈임없이 새로운 분야에 도전하며
             <br />
-            <span className="blue">전문성을 만들어가는 사람.</span>
+            <span className="blue">꾸준하게 전문성을 만들어가는 사람.</span>
           </h3>
 
           <p>
@@ -202,7 +203,7 @@ function About() {
             <span>01</span>
             <div>
               <h4>광고홍보학과 졸업</h4>
-              <p>중앙대학교 광고홍보학과</p>
+              <p>중앙대학교 광고홍보학과 졸업</p>
             </div>
           </div>
 
@@ -210,12 +211,19 @@ function About() {
             <span>02</span>
             <div>
               <h4>전통주 전문가</h4>
-              <p>전통주 양조,제품관리 및 소믈리에 경험</p>
+              <p>전통주 양조,제품관리 및 소믈리에를 경험</p>
             </div>
           </div>
 
           <div className="career-item">
             <span>03</span>
+            <div>
+              <h4>부트캠프</h4>
+              <p>솔데스크 웹/앱 개발 과정 수료</p>
+            </div>
+          </div>
+          <div className="career-item">
+            <span>04</span>
             <div>
               <h4>사이버 보안</h4>
               <p>사이버 보안 전문가 목표</p>

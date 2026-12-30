@@ -2,7 +2,7 @@
 export const profile = {
   name: "신재용",
   englishName: "SHIN JAEYONG",
-  role: "NETWORK SECURITY ENGINEER",
+  role: "보안 전문가",
   introduction:
     "네트워크와 시스템을 이해하고, 위협을 분석하며 안전한 인프라를 구축하는 보안 전문가를 목표로 합니다.",
   email: "sjy0574@gmail.com",
@@ -23,12 +23,12 @@ export const skills = [
   {
     category: "보안",
     description: "보안 진단 및 취약점 분석",
-    items: ["Burp Suite", "OWASP", "SQL Injection", "XSS", "CSRF", "Snort", "Suricata"]
+    items: ["Burp Suite", "Nmap", "CURL", "Metasploit", "VMware", "Hydra", "Gobuster", "OWASP", "SQL Injection", "XSS", "CSRF", "Snort", "Suricata"]
   },
   {
     category: "개발",
     description: "웹 애플리케이션 개발",
-    items: ["Java", "Spring Boot", "React", "JavaScript", "MySQL", "Git"]
+    items: ["Java","Python", "Spring Boot", "React", "JavaScript", "MySQL", "Git"]
   }
 ];
 
@@ -73,15 +73,16 @@ export const labs = [
     title: "Web Application Security",
     description: "SQL Injection, XSS, CSRF, SSRF 취약점 실습",
     tool: "Burp Suite / Kali Linux"
-  },
-  {
-    title: "Network Analysis",
-    description: "패킷 분석, 포트 스캔, 네트워크 공격 이해",
-    tool: "Wireshark / Nmap"
-  },
-  {
-    title: "Linux System Security",
-    description: "권한 관리, 서비스 설정, 시스템 보안 점검",
-    tool: "Ubuntu / Kali Linux"
   }
+  // ==================여기에 공부한 내용 추가하기========================
+  // {
+  //   title: "Network Analysis",
+  //   description: "패킷 분석, 포트 스캔, 네트워크 공격 이해",
+  //   tool: "Wireshark / Nmap"
+  // },
+  // {
+  //   title: "Linux System Security",
+  //   description: "권한 관리, 서비스 설정, 시스템 보안 점검",
+  //   tool: "Ubuntu / Kali Linux"
+  // }
 ];
