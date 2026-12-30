@@ -38,7 +38,7 @@ export const projects = [
     title: "CoffeeWriter Security Assessment",
     category: "웹 보안",
     description:
-      "Spring Boot 기반 웹 애플리케이션의 보안 취약점을 분석하고 보안 설정을 개선한 프로젝트.",
+      "Spring Boot 기반 웹 애플리케이션의 보안 취약점을 분석하고 보안 설정을 개선한 프로젝트입니다.",
     tags: ["Spring Security", "Burp Suite", "Docker", "AWS"],
     period: "2026",
     status: "완료",

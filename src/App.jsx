@@ -273,23 +273,35 @@ function Skills() {
   );
 }
 
+
 function Projects() {
   return (
     <section id="projects" className="section">
       <SectionTitle
         number="03"
         title="프로젝트"
-        subtitle="보안 프로젝트 목록입니다."
+        subtitle="제가 수행한 보안 프로젝트 목록입니다."
       />
 
       <div className="projects-list">
         {projects.map((project) => (
-          <article className="project-card" key={project.number}>
-            <div className="project-number">{project.number}</div>
+          <article
+            className="project-card"
+            key={project.number}
+          >
+            {/* 프로젝트 번호 */}
+            <div className="project-number">
+              {project.number}
+            </div>
 
+            {/* 프로젝트 내용 */}
             <div className="project-content">
-              <span className="small-label">{project.category}</span>
+              <span className="small-label">
+                {project.category}
+              </span>
+
               <h3>{project.title}</h3>
+
               <p>{project.description}</p>
 
               <div className="project-tags">
@@ -299,13 +311,29 @@ function Projects() {
               </div>
             </div>
 
+            {/* 프로젝트 정보 및 상세 보기 */}
             <div className="project-meta">
-              <span>{project.period}</span>
-              <span className="project-status">{project.status}</span>
-             <a href={project.link} aria-label="프로젝트 상세 보기">
-  <span>프로젝트 상세 보기</span>
-  <ArrowUpRight size={22} />
+
+              <div className="project-info">
+                <span>{project.period}</span>
+
+                <span className="project-status">
+                  {project.status}
+                </span>
+              </div>
+
+              <a
+  className="project-link"
+  href={project.link}
+  aria-label={`${project.title} 프로젝트 상세 보기`}
+>
+  <span className="project-link-label">VIEW</span>
+  <span className="project-link-text">
+    프로젝트 저장소
+  </span>
+  <ArrowUpRight size={19} />
 </a>
+
             </div>
           </article>
         ))}
@@ -313,6 +341,7 @@ function Projects() {
     </section>
   );
 }
+
 
 function SecurityLab() {
   return (

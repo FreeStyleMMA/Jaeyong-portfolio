@@ -1,13 +1,19 @@
 
+/* ==========================================
+   01. 기본 설정 및 전역 변수
+========================================== */
+
 @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+KR:wght@400;500;600;700;800&display=swap');
 
 :root {
+  /* 기본 폰트 및 전체 화면 색상 */
   font-family: 'Inter', 'Noto Sans KR', sans-serif;
   color: #e5edf7;
   background: #0b1220;
   font-synthesis: none;
   text-rendering: optimizeLegibility;
 
+  /* 공통 색상 변수 */
   --bg: #0b1220;
   --sidebar: #101a2b;
   --card: #131f32;
@@ -15,103 +21,139 @@
   --blue: #60a5fa;
   --text: #e5edf7;
   --muted: #8da0b8;
+
+  /* 프로젝트 상세 버튼 강조 색상 */
+  --accent-green: #087e78;
+  --accent-green-hover: #0b9b90;
 }
 
+/* 전체 요소 기본 여백 및 크기 초기화 */
 * {
   box-sizing: border-box;
   margin: 0;
   padding: 0;
 }
 
+/* 부드러운 스크롤 및 스크롤 위치 설정 */
 html {
   scroll-behavior: smooth;
   scroll-padding-top: 30px;
 }
 
+/* 웹페이지 기본 배경 설정 */
 body {
   min-width: 320px;
   background: var(--bg);
 }
 
-button, a {
+/* 버튼과 링크 폰트 통일 */
+button,
+a {
   font: inherit;
 }
 
+/* 버튼 마우스 커서 설정 */
 button {
   cursor: pointer;
 }
 
+/* 링크 기본 스타일 제거 */
 a {
   color: inherit;
   text-decoration: none;
 }
 
+/* ==========================================
+   02. 전체 포트폴리오 레이아웃
+========================================== */
+
 .portfolio {
   min-height: 100vh;
 }
 
-/* SIDEBAR */
+/* ==========================================
+   03. 사이드바
+========================================== */
 
+/* 왼쪽 고정 사이드바 */
 .sidebar {
   width: 250px;
   height: 100vh;
+
   position: fixed;
   left: 0;
   top: 0;
   z-index: 100;
+
   padding: 35px 22px;
+
   background: var(--sidebar);
   border-right: 1px solid var(--border);
+
   display: flex;
   flex-direction: column;
 }
 
+/* 로고 및 브랜드 영역 */
 .brand {
   display: flex;
   align-items: center;
   gap: 12px;
+
   font-size: 22px;
   font-weight: 800;
   letter-spacing: -1px;
 }
 
+/* 브랜드 아이콘 색상 */
 .brand svg {
   color: var(--blue);
 }
 
+/* 공통 파란색 텍스트 */
 .blue {
   color: var(--blue);
 }
 
+/* 프로필 영역 */
 .sidebar-profile {
   margin: 55px 0 45px;
   text-align: center;
 }
 
+/* 프로필 이미지 또는 이니셜 */
 .profile-avatar {
   width: 75px;
   height: 75px;
+
   margin: auto auto 15px;
+
   border-radius: 50%;
+
   display: grid;
   place-items: center;
+
   font-size: 24px;
   font-weight: 800;
+
   color: var(--blue);
   background: #1d3554;
   border: 1px solid #38608a;
 }
 
+/* 프로필 이름 */
 .sidebar-profile h3 {
   font-size: 16px;
   margin-bottom: 6px;
 }
 
+/* 프로필 소개 문구 */
 .sidebar-profile p {
   color: var(--muted);
   font-size: 12px;
 }
 
+/* 메뉴 및 섹션 공통 소제목 */
 .nav-label,
 .small-label,
 .section-number {
@@ -121,128 +163,168 @@ a {
   letter-spacing: 1.5px;
 }
 
+/* 사이드바 메뉴 제목 */
 .nav-label {
   margin-bottom: 15px;
 }
 
+/* 사이드바 메뉴 목록 */
 .sidebar nav {
   display: flex;
   flex-direction: column;
   gap: 7px;
 }
 
+/* 사이드바 개별 메뉴 */
 .nav-item {
   width: 100%;
+
   display: flex;
   align-items: center;
   gap: 13px;
+
   padding: 13px 12px;
+
   color: var(--muted);
   background: transparent;
+
   border: none;
   border-radius: 8px;
+
   font-size: 11px;
   font-weight: 700;
   text-align: left;
-  transition: .2s;
+
+  transition: 0.2s;
 }
 
+/* 메뉴 마우스 오버 및 활성화 상태 */
 .nav-item:hover,
 .nav-item.active {
   color: #fff;
   background: #1d3554;
 }
 
+/* 활성화된 메뉴 아이콘 */
 .nav-item.active svg {
   color: var(--blue);
 }
 
+/* 사이드바 하단 영역 */
 .sidebar-bottom {
   margin-top: auto;
+
   display: flex;
   flex-direction: column;
   gap: 17px;
 }
 
+/* 구직 및 활동 가능 상태 */
 .availability {
   font-size: 9px;
   color: var(--muted);
-  letter-spacing: .7px;
+  letter-spacing: 0.7px;
 }
 
+/* 활동 상태 표시 점 */
 .status-dot {
   width: 7px;
   height: 7px;
+
   display: inline-block;
+
   margin-right: 8px;
+
   border-radius: 50%;
   background: #4ade80;
   box-shadow: 0 0 10px #4ade80;
 }
 
+/* 사이드바 하단 링크 */
 .sidebar-bottom a {
   display: flex;
   align-items: center;
   gap: 10px;
+
   color: var(--muted);
   font-size: 12px;
 }
 
+/* 하단 링크 마우스 오버 */
 .sidebar-bottom a:hover {
   color: var(--blue);
 }
 
-/* MAIN */
+/* ==========================================
+   04. 메인 콘텐츠 영역
+========================================== */
 
+/* 사이드바 오른쪽 메인 콘텐츠 */
 .main-content {
   margin-left: 250px;
   padding: 0 7%;
   max-width: 1800px;
 }
 
+/* 각 섹션 공통 레이아웃 */
 .section {
   padding: 110px 0;
   border-bottom: 1px solid var(--border);
 }
 
+/* 섹션 제목 영역 */
 .section-heading {
   margin-bottom: 45px;
 }
 
+/* 섹션 메인 제목 */
 .section-heading h2 {
   margin: 12px 0;
+
   font-size: clamp(28px, 4vw, 42px);
   letter-spacing: -1.5px;
 }
 
+/* 섹션 설명 문구 */
 .section-heading p {
   color: var(--muted);
   font-size: 14px;
 }
 
-/* HERO */
+/* ==========================================
+   05. 메인 소개 영역 (HERO)
+========================================== */
 
+/* 메인 소개 섹션 전체 */
 .hero {
   min-height: 100vh;
+
   position: relative;
+
   display: flex;
   align-items: center;
   justify-content: space-between;
+
   gap: 30px;
 }
 
+/* 메인 소개 텍스트 영역 */
 .hero-content {
   max-width: 690px;
 }
 
+/* 메인 소개 상단 영문 문구 */
 .eyebrow {
   color: var(--blue);
+
   font-size: 11px;
   font-weight: 700;
   letter-spacing: 2px;
+
   margin-bottom: 28px;
 }
 
+/* 메인 소개 메인 제목 */
 .hero h1 {
   font-size: clamp(38px, 5vw, 67px);
   line-height: 1.2;
@@ -250,29 +332,36 @@ a {
   font-weight: 800;
 }
 
+/* 메인 제목 강조 텍스트 */
 .hero h1 span {
   color: var(--blue);
 }
 
+/* 메인 소개 직무 및 부제목 */
 .hero h2 {
   margin-top: 35px;
   font-size: 22px;
 }
 
+/* 부제목 보조 설명 */
 .hero h2 small {
   color: var(--muted);
   font-size: 12px;
   font-weight: 400;
 }
 
+/* 메인 소개 설명 문구 */
 .hero-description {
   max-width: 510px;
+
   margin-top: 18px;
+
   color: var(--muted);
   line-height: 1.9;
   font-size: 14px;
 }
 
+/* 메인 소개 및 기술 태그 공통 */
 .hero-tags,
 .project-tags,
 .skill-tags {
@@ -281,449 +370,896 @@ a {
   gap: 9px;
 }
 
+/* 메인 소개 기술 태그 간격 */
 .hero-tags {
   margin-top: 25px;
 }
 
+/* 메인 소개 및 기술 태그 디자인 */
 .hero-tags span,
 .project-tags span,
 .skill-tags span {
   padding: 8px 11px;
+
   color: #a9c9f0;
   background: #182b43;
+
   border: 1px solid #294361;
   border-radius: 5px;
+
   font-size: 10px;
 }
 
+/* 메인 소개 버튼 영역 */
 .hero-actions {
   display: flex;
   gap: 12px;
   margin-top: 35px;
 }
 
+/* 메인 소개 공통 버튼 */
 .primary-button,
 .secondary-button {
   display: flex;
   align-items: center;
   gap: 10px;
+
   padding: 14px 19px;
+
   border-radius: 6px;
+
   font-size: 12px;
   font-weight: 700;
-  transition: .2s;
+
+  transition: 0.2s;
 }
 
+/* 주요 버튼 */
 .primary-button {
   background: #2563eb;
   color: white;
   border: 1px solid #2563eb;
 }
 
+/* 주요 버튼 마우스 오버 */
 .primary-button:hover {
   background: #1d4ed8;
 }
 
+/* 보조 버튼 */
 .secondary-button {
   color: var(--text);
   background: transparent;
   border: 1px solid var(--border);
 }
 
+/* 보조 버튼 마우스 오버 */
 .secondary-button:hover {
   border-color: var(--blue);
 }
 
+/* 메인 소개 우측 시각 요소 */
 .hero-visual {
   flex-shrink: 0;
+
   width: 260px;
   height: 260px;
+
   border-radius: 50%;
   border: 1px solid #294361;
-  background: radial-gradient(circle, #1c3859, #0b1220 70%);
+
+  background: radial-gradient(
+    circle,
+    #1c3859,
+    #0b1220 70%
+  );
+
   display: grid;
   place-items: center;
+
   position: relative;
 }
 
+/* 시각 요소 내부 아이콘 */
 .visual-circle {
   color: var(--blue);
 }
 
+/* 시각 요소 하단 설명 */
 .visual-label {
   position: absolute;
   bottom: -35px;
+
   display: flex;
   gap: 20px;
+
   font-size: 10px;
   color: var(--muted);
 }
 
+/* 시각 요소 강조 텍스트 */
 .visual-label strong {
   color: var(--blue);
 }
 
+/* 아래로 스크롤 안내 */
 .scroll-indicator {
   position: absolute;
   bottom: 35px;
   left: 0;
+
   display: flex;
   align-items: center;
   gap: 10px;
+
   color: var(--muted);
   font-size: 10px;
   letter-spacing: 1px;
 }
 
-/* ABOUT */
+/* ==========================================
+   06. 자기소개 영역 (ABOUT)
+========================================== */
 
+/* 자기소개 및 경력 카드 배치 */
 .about-grid {
   display: grid;
   grid-template-columns: 1.2fr 1fr;
   gap: 35px;
 }
 
+/* 자기소개 및 경력 카드 공통 디자인 */
 .about-main,
 .career-card,
 .skill-card,
 .lab-card {
   padding: 30px;
+
   border: 1px solid var(--border);
   border-radius: 10px;
+
   background: var(--card);
 }
 
+/* 자기소개 메인 제목 */
 .about-main h3 {
   margin: 25px 0;
+
   font-size: 25px;
   line-height: 1.6;
 }
 
+/* 자기소개 상세 설명 */
 .about-main p {
   margin-top: 15px;
+
   color: var(--muted);
   font-size: 13px;
   line-height: 2;
 }
 
+/* 경력 카드 내부 배치 */
 .career-card {
   display: flex;
   flex-direction: column;
   gap: 25px;
 }
 
+/* 개별 경력 항목 */
 .career-item {
   display: flex;
   gap: 18px;
   align-items: flex-start;
 }
 
+/* 경력 번호 또는 기간 강조 */
 .career-item > span {
   color: var(--blue);
   font-size: 14px;
   font-weight: 800;
 }
 
+/* 경력 제목 */
 .career-item h4 {
   margin-bottom: 8px;
   font-size: 14px;
 }
 
+/* 경력 설명 */
 .career-item p {
   color: var(--muted);
   font-size: 12px;
 }
 
-/* SKILLS */
+/* ==========================================
+   07. 기술 역량 영역 (SKILLS)
+========================================== */
 
+/* 기술 카드 그리드 */
 .skills-grid {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
   gap: 20px;
 }
 
+/* 기술 카드 애니메이션 */
 .skill-card {
-  transition: .25s;
+  transition: 0.25s;
 }
 
+/* 기술 및 보안 실습 카드 마우스 오버 */
 .skill-card:hover,
 .lab-card:hover {
   border-color: #3b82f6;
   transform: translateY(-4px);
 }
 
+/* 기술 카드 아이콘 */
 .skill-icon {
   color: var(--blue);
   margin-bottom: 20px;
 }
 
+/* 기술 카드 제목 */
 .skill-card h3 {
   font-size: 16px;
   margin-bottom: 10px;
 }
 
+/* 기술 카드 설명 */
 .skill-card > p {
   color: var(--muted);
+
   font-size: 12px;
   margin-bottom: 20px;
+
   line-height: 1.7;
 }
 
-/* PROJECTS */
+/* ==========================================
+   08. 프로젝트 영역 (PROJECTS)
+========================================== */
 
+/* 프로젝트 목록 세로 배치 */
 .projects-list {
   display: flex;
   flex-direction: column;
-  gap: 18px;
+  gap: 20px;
 }
 
+/* ------------------------------------------
+   08-1. 프로젝트 카드
+------------------------------------------ */
+
+/* 프로젝트 번호, 내용, 상세 버튼 3단 배치 */
 .project-card {
   display: grid;
-  grid-template-columns: 55px 1fr 130px;
-  gap: 20px;
+
+  grid-template-columns:
+    60px
+    minmax(0, 1fr)
+    230px;
+
   align-items: center;
-  padding: 30px;
+  gap: 24px;
+
+  padding: 30px 32px;
+
   background: var(--card);
+
   border: 1px solid var(--border);
-  border-radius: 10px;
-  transition: .25s;
+  border-radius: 12px;
+
+  transition: all 0.25s ease;
 }
 
+/* 프로젝트 카드 마우스 오버 효과 */
 .project-card:hover {
-  border-color: var(--blue);
+  border-color: #477fc5;
   background: #17263a;
+
+  transform: translateY(-2px);
+
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
 }
 
+/* ------------------------------------------
+   08-2. 프로젝트 번호
+------------------------------------------ */
+
+/* 프로젝트 순번 */
 .project-number {
-  font-size: 25px;
+  font-size: 34px;
   font-weight: 800;
-  color: #41678e;
+
+  color: #477eae;
+  letter-spacing: -2px;
 }
 
+/* ------------------------------------------
+   08-3. 프로젝트 상세 정보
+------------------------------------------ */
+
+/* 프로젝트 설명 영역 */
+.project-content {
+  min-width: 0;
+}
+
+/* 프로젝트 카테고리 */
+.project-content .small-label {
+  display: inline-block;
+
+  color: var(--blue);
+
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1.3px;
+
+  margin-bottom: 10px;
+}
+
+/* 프로젝트 제목 */
 .project-content h3 {
-  margin: 12px 0;
-  font-size: 19px;
+  margin: 0 0 12px;
+
+  font-size: 21px;
+  font-weight: 700;
+
+  color: var(--text);
+  letter-spacing: -0.5px;
+  line-height: 1.5;
+
+  overflow-wrap: anywhere;
 }
 
+/* 프로젝트 설명 */
 .project-content > p {
-  max-width: 600px;
-  margin-bottom: 18px;
+  max-width: 650px;
+
+  margin-bottom: 20px;
+
   color: var(--muted);
-  font-size: 12px;
+
+  font-size: 13px;
   line-height: 1.8;
 }
 
-.project-meta {
+/* ------------------------------------------
+   08-4. 프로젝트 기술 태그
+------------------------------------------ */
+
+/* 프로젝트 기술 태그 목록 */
+.project-tags {
   display: flex;
-  flex-direction: column;
-  align-items: flex-end;
-  gap: 12px;
-  color: var(--muted);
+  flex-wrap: wrap;
+  gap: 9px;
+}
+
+/* 개별 기술 태그 */
+.project-tags span {
+  padding: 8px 12px;
+
+  color: #a9c9f0;
+  background: #182b43;
+
+  border: 1px solid #294361;
+  border-radius: 6px;
+
   font-size: 11px;
 }
 
-.project-meta a {
-  color: var(--blue);
+/* ------------------------------------------
+   08-5. 프로젝트 기간 및 상태
+------------------------------------------ */
+
+/* 프로젝트 우측 정보 영역 */
+.project-meta {
+  display: flex;
+  flex-direction: column;
+
+  align-items: stretch;
+  justify-content: space-between;
+
+  align-self: stretch;
+  min-width: 0;
+
+  gap: 20px;
 }
 
+/* 프로젝트 기간 및 진행 상태 배치 */
+.project-info {
+  display: flex;
+
+  align-items: center;
+  justify-content: flex-end;
+
+  flex-wrap: wrap;
+  gap: 12px;
+
+  color: var(--muted);
+  font-size: 12px;
+}
+
+/* 프로젝트 완료 상태 표시 */
 .project-status {
-  padding: 5px 8px;
-  border-radius: 4px;
+  padding: 6px 10px;
+
+  border-radius: 5px;
+
   background: #203750;
   color: #93c5fd;
-  font-size: 10px;
+
+  font-size: 11px;
+  font-weight: 600;
+
+  white-space: nowrap;
 }
 
-/* LAB */
+/* ------------------------------------------
+   08-6. 프로젝트 상세 보기 버튼
+------------------------------------------ */
 
+/* 프로젝트 상세 페이지 이동 버튼 */
+.project-link {
+
+  width: 190px;
+  height: 40px;
+
+  align-self: flex-end;
+  margin-left: auto;
+
+
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+
+  gap: 10px;
+  padding: 0 12px;
+
+  background: var(--accent-green);
+
+  border: 1px solid #10a99b;
+  border-radius: 7px;
+
+  color: #ffffff !important;
+
+  font-size: 13px;
+  font-weight: 600;
+
+  white-space: nowrap;
+
+  transition: all 0.25s ease;
+}
+
+/* 상세 보기 버튼 내부 VIEW 배지 */
+.project-link-label {
+  flex-shrink: 0;
+margin-top: 5px;
+  padding: 4.5px 6px;
+
+  background: #075b58;
+  border-radius: 4px;
+
+  color: #8cf7e8;
+
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 0.4px;
+}
+
+/* 상세 보기 버튼 텍스트 */
+.project-link-text {
+  color: #ffffff;
+}
+
+/* 상세 보기 버튼 화살표 */
+.project-link svg {
+  flex-shrink: 0;
+  transition: transform 0.2s ease;
+}
+
+/* 상세 보기 버튼 마우스 오버 */
+.project-link:hover {
+  background: var(--accent-green-hover);
+  border-color: #2dd4bf;
+
+  box-shadow: 0 5px 18px rgba(16, 185, 129, 0.2);
+
+  transform: translateY(-2px);
+}
+
+/* 마우스 오버 시 화살표 이동 */
+.project-link:hover svg {
+  transform: translate(3px, -3px);
+}
+
+/* 키보드 접근 시 버튼 포커스 표시 */
+.project-link:focus-visible {
+  outline: 3px solid #60a5fa;
+  outline-offset: 4px;
+}
+
+/* ==========================================
+   09. 보안 실습 영역 (SECURITY LAB)
+========================================== */
+
+/* 보안 실습 카드 그리드 */
 .lab-grid {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
   gap: 18px;
 }
 
+/* 보안 실습 카드 전환 효과 */
 .lab-card {
-  transition: .25s;
+  transition: 0.25s;
 }
 
+/* 실습 항목 번호 */
 .lab-number {
   display: block;
+
   margin-bottom: 25px;
+
   color: var(--blue);
+
   font-size: 10px;
   font-weight: 700;
   letter-spacing: 1px;
 }
 
+/* 보안 실습 아이콘 */
 .lab-card > svg {
   color: var(--blue);
   margin-bottom: 20px;
 }
 
+/* 보안 실습 제목 */
 .lab-card h3 {
   font-size: 15px;
   margin-bottom: 15px;
 }
 
+/* 보안 실습 설명 */
 .lab-card p {
   min-height: 55px;
+
   color: var(--muted);
+
   font-size: 12px;
   line-height: 1.8;
 }
 
+/* 사용 도구 및 실습 기술 */
 .lab-tool {
   display: inline-block;
+
   margin-top: 18px;
+
   color: var(--blue);
   font-size: 10px;
 }
 
-/* CONTACT */
+/* ==========================================
+   10. 연락처 영역 (CONTACT)
+========================================== */
 
+/* 연락처 메인 카드 */
 .contact-card {
   padding: 50px;
+
   text-align: center;
+
   border: 1px solid var(--border);
   border-radius: 10px;
-  background: linear-gradient(135deg, #142b46, #101a2b);
+
+  background: linear-gradient(
+    135deg,
+    #142b46,
+    #101a2b
+  );
 }
 
+/* 연락처 메인 제목 */
 .contact-card h3 {
   font-size: 27px;
   margin-bottom: 15px;
 }
 
+/* 연락처 안내 문구 */
 .contact-card > p {
   color: var(--muted);
   font-size: 13px;
 }
 
+/* 연락처 링크 목록 */
 .contact-links {
   display: flex;
+
   justify-content: center;
   flex-wrap: wrap;
+
   gap: 15px;
   margin-top: 30px;
 }
 
+/* 이메일 및 외부 링크 */
 .contact-links a {
   display: flex;
   align-items: center;
   gap: 10px;
+
   padding: 12px 17px;
+
   border: 1px solid var(--border);
   border-radius: 6px;
+
   font-size: 12px;
+
+  transition: 0.2s;
 }
 
+/* 연락처 링크 마우스 오버 */
 .contact-links a:hover {
   border-color: var(--blue);
   color: var(--blue);
 }
 
-/* FOOTER */
+/* ==========================================
+   11. 푸터 영역 (FOOTER)
+========================================== */
 
+/* 페이지 하단 저작권 및 안내 문구 */
 footer {
   padding: 35px 0;
+
   color: var(--muted);
+
   font-size: 10px;
   text-align: center;
   letter-spacing: 1px;
 }
 
-/* MOBILE */
+/* ==========================================
+   12. 모바일 메뉴 기본 설정
+========================================== */
 
+/* PC 화면에서는 모바일 메뉴 숨김 */
 .mobile-menu {
   display: none;
 }
 
+/* ==========================================
+   13. 태블릿 반응형 설정
+   화면 너비 1100px 이하
+========================================== */
+
 @media (max-width: 1100px) {
+
+  /* 메인 소개 시각 요소 크기 축소 */
   .hero-visual {
     width: 190px;
     height: 190px;
   }
 
+  /* 메인 콘텐츠 좌우 여백 조정 */
   .main-content {
     padding: 0 5%;
   }
 
+  /* 보안 실습 카드를 한 열로 배치 */
   .lab-grid {
     grid-template-columns: 1fr;
   }
-}
 
-@media (max-width: 760px) {
-  .sidebar {
-    transform: translateX(-100%);
-    transition: .3s;
+  /* 프로젝트 카드 열 너비 조정 */
+  .project-card {
+    grid-template-columns:
+      50px
+      minmax(0, 1fr)
+      220px;
+
+    gap: 18px;
+    padding: 25px;
   }
 
+  /* 태블릿에서 프로젝트 제목 크기 조정 */
+  .project-content h3 {
+    font-size: 18px;
+  }
+
+  /* 태블릿에서 상세 보기 버튼 크기 조정 */
+  .project-link {
+    font-size: 12px;
+    gap: 8px;
+  }
+}
+
+/* ==========================================
+   14. 모바일 반응형 설정
+   화면 너비 760px 이하
+========================================== */
+
+@media (max-width: 760px) {
+
+  /* 사이드바 기본 숨김 */
+  .sidebar {
+    transform: translateX(-100%);
+    transition: 0.3s;
+  }
+
+  /* 모바일 메뉴 활성화 시 사이드바 표시 */
   .sidebar-open {
     transform: translateX(0);
   }
 
+  /* 모바일 햄버거 메뉴 버튼 */
   .mobile-menu {
     display: grid;
     place-items: center;
+
     position: fixed;
+
     z-index: 110;
+
     top: 15px;
     right: 15px;
+
     width: 43px;
     height: 43px;
+
     color: white;
     background: #1d3554;
+
     border: 1px solid var(--border);
     border-radius: 7px;
   }
 
+  /* 모바일 메인 콘텐츠 사이드바 여백 제거 */
   .main-content {
     margin-left: 0;
     padding: 0 22px;
   }
 
+  /* 모바일 메인 소개 영역 */
   .hero {
     min-height: 850px;
+
     align-items: flex-start;
     justify-content: center;
+
     flex-direction: column;
+
     padding-top: 100px;
   }
 
+  /* 모바일에서 메인 소개 시각 요소 숨김 */
   .hero-visual {
     display: none;
   }
 
+  /* 모바일 메인 제목 크기 */
   .hero h1 {
     font-size: 40px;
   }
 
+  /* 자기소개 및 기술 카드를 한 열로 배치 */
   .about-grid,
   .skills-grid {
     grid-template-columns: 1fr;
   }
 
+  /* ----------------------------------------
+     모바일 프로젝트 카드
+  ---------------------------------------- */
+
+  /* 프로젝트 번호와 내용을 두 열로 배치 */
   .project-card {
-    grid-template-columns: 35px 1fr;
-    padding: 20px;
+    grid-template-columns:
+      40px
+      minmax(0, 1fr);
+
+    gap: 15px;
+    padding: 22px;
   }
 
+  /* 모바일 프로젝트 번호 크기 */
+  .project-number {
+    font-size: 27px;
+  }
+
+  /* 모바일 프로젝트 제목 크기 */
+  .project-content h3 {
+    font-size: 17px;
+    line-height: 1.5;
+  }
+
+  /* 모바일 프로젝트 설명 크기 */
+  .project-content > p {
+    font-size: 12px;
+  }
+
+  /* 프로젝트 정보와 버튼을 카드 하단에 배치 */
   .project-meta {
-    grid-column: 2;
-    align-items: flex-start;
-    flex-direction: row;
+    grid-column: 1 / -1;
+
+    flex-direction: column;
+    align-items: stretch;
+
+    gap: 18px;
+
+    padding-top: 18px;
+
+    border-top: 1px solid var(--border);
   }
 
+  /* 프로젝트 기간과 상태 양쪽 정렬 */
+  .project-info {
+    justify-content: space-between;
+  }
+
+  /* 모바일 상세 보기 버튼 전체 너비 적용 */
+  .project-link {
+    width: 100%;
+    min-height: 50px;
+    font-size: 13px;
+  }
+
+  /* 모바일 연락처 카드 여백 */
   .contact-card {
     padding: 35px 20px;
   }
 
+  /* 모바일 연락처 제목 크기 */
   .contact-card h3 {
     font-size: 21px;
   }
 
+  /* 모바일 섹션 간격 */
   .section {
     padding: 85px 0;
+  }
+}
+
+/* ==========================================
+   15. 소형 모바일 반응형 설정
+   화면 너비 400px 이하
+========================================== */
+
+@media (max-width: 400px) {
+
+  /* 프로젝트 카드 여백 축소 */
+  .project-card {
+    padding: 17px;
+    gap: 12px;
+  }
+
+  /* 프로젝트 번호 크기 축소 */
+  .project-number {
+    font-size: 20px;
+  }
+
+  /* 프로젝트 제목 크기 축소 */
+  .project-content h3 {
+    font-size: 15px;
+  }
+
+  /* 기술 태그 간격 축소 */
+  .project-tags {
+    gap: 6px;
+  }
+
+  /* 기술 태그 크기 축소 */
+  .project-tags span {
+    padding: 6px 8px;
+    font-size: 10px;
+  }
+
+  /* 작은 화면에서 상세 보기 버튼 크기 조정 */
+  .project-link {
+    gap: 7px;
+    padding: 0 8px;
+    font-size: 12px;
   }
 }
