@@ -4,14 +4,14 @@ export const profile = {
   englishName: "SHIN JAEYONG",
   role: "NETWORK SECURITY ENGINEER",
   introduction:
-    "네트워크와 시스템을 이해하고, 위협을 분석하며 안전한 인프라를 구축하는 보안 엔지니어를 목표로 합니다.",
-  email: "your-email@example.com",
-  github: "https://github.com/your-github"
+    "네트워크와 시스템을 이해하고, 위협을 분석하며 안전한 인프라를 구축하는 보안 전문가를 목표로 합니다.",
+  email: "sjy0574@gmail.com",
+  github: "https://github.com/FrestyleMMA"
 };
 
 export const skills = [
   {
-    category: "NETWORK",
+    category: "네트워크",
     description: "네트워크 구조 및 트래픽 분석",
     items: ["TCP/IP", "OSI 7 Layer", "Routing", "Switching", "VLAN", "NAT", "ACL", "Wireshark", "Nmap"]
   },
@@ -21,12 +21,12 @@ export const skills = [
     items: ["Linux", "Ubuntu", "Kali Linux", "Docker", "Nginx", "AWS EC2"]
   },
   {
-    category: "SECURITY",
+    category: "보안",
     description: "보안 진단 및 취약점 분석",
     items: ["Burp Suite", "OWASP", "SQL Injection", "XSS", "CSRF", "Snort", "Suricata"]
   },
   {
-    category: "DEVELOPMENT",
+    category: "개발",
     description: "웹 애플리케이션 개발",
     items: ["Java", "Spring Boot", "React", "JavaScript", "MySQL", "Git"]
   }
@@ -36,36 +36,36 @@ export const projects = [
   {
     number: "01",
     title: "CoffeeWriter Security Assessment",
-    category: "WEB SECURITY",
+    category: "웹 보안",
     description:
       "Spring Boot 기반 웹 애플리케이션의 보안 취약점을 분석하고 보안 설정을 개선한 프로젝트.",
     tags: ["Spring Security", "Burp Suite", "Docker", "AWS"],
     period: "2026",
-    status: "Completed",
-    link: "#"
-  },
-  {
-    number: "02",
-    title: "Network Security Infrastructure",
-    category: "NETWORK SECURITY",
-    description:
-      "네트워크 구조 설계와 접근통제, 보안 장비 및 트래픽 분석을 수행하는 인프라 프로젝트.",
-    tags: ["Network", "Linux", "Firewall", "IDS / IPS"],
-    period: "2026",
-    status: "In Progress",
-    link: "#"
-  },
-  {
-    number: "03",
-    title: "Web Vulnerability Analysis",
-    category: "PENETRATION TESTING",
-    description:
-      "TryHackMe 환경에서 다양한 웹 취약점을 재현하고 공격 과정과 대응 방안을 분석.",
-    tags: ["Kali Linux", "Burp Suite", "OWASP"],
-    period: "2026",
-    status: "Completed",
-    link: "#"
+    status: "완료",
+    link: "https://github.com/FreeStyleMMA/CoffeeWriter-Security-Assessment"
   }
+  //   {
+  //     number: "02",
+  //     title: "Network Security Infrastructure",
+  //     category: "NETWORK SECURITY",
+  //     description:
+  //       "네트워크 구조 설계와 접근통제, 보안 장비 및 트래픽 분석을 수행하는 인프라 프로젝트.",
+  //     tags: ["Network", "Linux", "Firewall", "IDS / IPS"],
+  //     period: "2026",
+  //     status: "In Progress",
+  //     link: "#"
+  //   },
+  //   {
+  //     number: "03",
+  //     title: "Web Vulnerability Analysis",
+  //     category: "PENETRATION TESTING",
+  //     description:
+  //       "TryHackMe 환경에서 다양한 웹 취약점을 재현하고 공격 과정과 대응 방안을 분석.",
+  //     tags: ["Kali Linux", "Burp Suite", "OWASP"],
+  //     period: "2026",
+  //     status: "Completed",
+  //     link: "#"
+  //   }
 ];
 
 export const labs = [

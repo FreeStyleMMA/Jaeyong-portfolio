@@ -21,12 +21,12 @@ import { profile, skills, projects, labs } from "./data/portfolio";
 import "./App.css";
 
 const navigation = [
-  { id: "home", label: "HOME", icon: UserRound },
-  { id: "about", label: "ABOUT ME", icon: UserRound },
-  { id: "skills", label: "TECHNICAL SKILLS", icon: Code2 },
-  { id: "projects", label: "PROJECTS", icon: FolderGit2 },
-  { id: "lab", label: "SECURITY LAB", icon: Terminal },
-  { id: "contact", label: "CONTACT", icon: Mail }
+  { id: "home", label: "홈", icon: UserRound },
+  { id: "about", label: "경력 및 활동", icon: UserRound },
+  { id: "skills", label: "기술 스택", icon: Code2 },
+  { id: "projects", label: "프로젝트 소개", icon: FolderGit2 },
+  { id: "lab", label: "학습 성과", icon: Terminal },
+  { id: "contact", label: "연락처", icon: Mail }
 ];
 
 function Sidebar({ active, onNavigate, open, setOpen }) {
