@@ -49,7 +49,7 @@ function Sidebar({ active, onNavigate, open, setOpen }) {
         <div className="sidebar-profile">
           <div className="profile-avatar">JY</div>
           <h3>{profile.name}</h3>
-          <p>Security Engineer</p>
+          <p>보안 전문가</p>
         </div>
 
         <div className="nav-label">PORTFOLIO</div>
@@ -110,7 +110,7 @@ function Hero({ onNavigate }) {
           <span className="status-dot" />
           ASPIRING SECURITY ENGINEER
         </div>
-
+        {/* !!!이 부분 처리!!! */}
         <h1>
           Securing Networks.
           <br />
@@ -124,9 +124,9 @@ function Hero({ onNavigate }) {
         </p>
 
         <div className="hero-tags">
-          <span>NETWORK SECURITY</span>
-          <span>INFRASTRUCTURE</span>
-          <span>VULNERABILITY ASSESSMENT</span>
+          <span>취약점 분석</span>
+          <span>보안 컨설팅</span>
+          <span>인프라 보안</span>
         </div>
 
         <div className="hero-actions">
