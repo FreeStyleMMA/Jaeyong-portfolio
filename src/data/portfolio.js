@@ -6,7 +6,7 @@ export const profile = {
   introduction:
     "네트워크와 시스템을 이해하고, 위협을 분석하며 안전한 인프라를 구축하는 보안 전문가를 목표로 합니다.",
   email: "sjy0574@gmail.com",
-  github: "https://github.com/FrestyleMMA"
+  github: "https://github.com/FreeStyleMMA"
 };
 
 export const skills = [

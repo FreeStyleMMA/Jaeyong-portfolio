@@ -26,7 +26,7 @@ const navigation = [
   { id: "skills", label: "기술 스택", icon: Code2 },
   { id: "projects", label: "프로젝트 소개", icon: FolderGit2 },
   { id: "lab", label: "학습 성과", icon: Terminal },
-  { id: "contact", label: "연락처", icon: Mail }
+  { id: "contact", label: "Contact Me", icon: Mail }
 ];
 
 function Sidebar({ active, onNavigate, open, setOpen }) {
@@ -43,7 +43,7 @@ function Sidebar({ active, onNavigate, open, setOpen }) {
       <aside className={`sidebar ${open ? "sidebar-open" : ""}`}>
         <div className="brand">
           <ShieldCheck size={30} />
-          <span>JY<span className="blue">.SEC</span></span>
+          <span>JY<span className="blue">.SECURITY</span></span>
         </div>
 
         <div className="sidebar-profile">
@@ -111,11 +111,11 @@ function Hero({ onNavigate }) {
           성장하는 사이버 보안 전문가
         </div>
         {/* !!!이 부분 처리!!! */}
-        <h1>
-          끈임없이 도전합니다
+        <h2>
+          새롭게 도전하며
           <br />
-          <span>끈질기게 파고듭니다.</span>
-        </h1>
+          <span>끈임없이 성장합니다.</span>
+        </h2>
 
         <h2>{profile.name} <small>/ {profile.englishName}</small></h2>
 
@@ -169,8 +169,8 @@ function About() {
     <section id="about" className="section">
       <SectionTitle
         number="01"
-        title="introduction"
-        subtitle="My background, experiences and direction."
+        title="소개"
+        // subtitle="My background, experiences and direction."
       />
 
       <div className="about-grid">
@@ -179,7 +179,7 @@ function About() {
           <h3>
             끈임없이 새로운 분야에 도전하며
             <br />
-            <span className="blue">꾸준하게 전문성을 만들어가는 사람.</span>
+            <span className="blue">꾸준하게 성장해 나가는 사람.</span>
           </h3>
 
           <p>
@@ -197,7 +197,7 @@ function About() {
         </div>
 
         <div className="career-card">
-          <span className="small-label">CAREER JOURNEY</span>
+          <span className="small-label">이력 사항Y</span>
 
           <div className="career-item">
             <span>01</span>
@@ -212,6 +212,7 @@ function About() {
             <div>
               <h4>전통주 전문가</h4>
               <p>전통주 양조,제품관리 및 소믈리에를 경험</p>
+              <p>2020.06 ~ 2022.12</p>
             </div>
           </div>
 
@@ -220,6 +221,8 @@ function About() {
             <div>
               <h4>부트캠프</h4>
               <p>솔데스크 웹/앱 개발 과정 수료</p>
+              <p>2025.03 ~ 2025.10</p>
+ 
             </div>
           </div>
           <div className="career-item">
@@ -227,6 +230,7 @@ function About() {
             <div>
               <h4>사이버 보안</h4>
               <p>사이버 보안 전문가 목표</p>
+              <p>2025.10 ~ </p>
             </div>
           </div>
         </div>
@@ -299,7 +303,7 @@ function Projects() {
               <span>{project.period}</span>
               <span className="project-status">{project.status}</span>
               <a href={project.link} aria-label="프로젝트 상세 보기">
-                <ArrowUpRight size={22} />
+                <P> 프로젝트 상세 보기 </P><ArrowUpRight size={22} />
               </a>
             </div>
           </article>
