@@ -77,7 +77,7 @@ function Sidebar({ active, onNavigate, open, setOpen }) {
         <div className="sidebar-bottom">
           <div className="availability">
             <span className="status-dot" />
-            OPEN TO OPPORTUNITIES
+
           </div>
 
           <a href={profile.github} target="_blank" rel="noreferrer">
@@ -168,7 +168,7 @@ function About() {
     <section id="about" className="section">
       <SectionTitle
         number="01"
-        title="About Me"
+        title="자기소개"
         subtitle="My background, experiences and direction."
       />
 
@@ -201,7 +201,7 @@ function About() {
           <div className="career-item">
             <span>01</span>
             <div>
-              <h4>Advertising & PR</h4>
+              <h4>광고홍보학과 졸업</h4>
               <p>중앙대학교 광고홍보학과</p>
             </div>
           </div>
@@ -209,16 +209,16 @@ function About() {
           <div className="career-item">
             <span>02</span>
             <div>
-              <h4>Traditional Liquor</h4>
-              <p>양조 및 제품 관리 경험</p>
+              <h4>전통주 전문가</h4>
+              <p>전통주 양조,제품관리 및 소믈리에 경험</p>
             </div>
           </div>
 
           <div className="career-item">
             <span>03</span>
             <div>
-              <h4>Cyber Security</h4>
-              <p>Network Security Engineer 목표</p>
+              <h4>사이버 보안</h4>
+              <p>사이버 보안 전문가 목표</p>
             </div>
           </div>
         </div>
@@ -234,8 +234,8 @@ function Skills() {
     <section id="skills" className="section">
       <SectionTitle
         number="02"
-        title="Technical Skills"
-        subtitle="Technologies and tools I have studied and practiced."
+        title="기술 스택"
+        subtitle="제가 공부하고 활용한 기술 스택입니다."
       />
 
       <div className="skills-grid">
@@ -266,8 +266,8 @@ function Projects() {
     <section id="projects" className="section">
       <SectionTitle
         number="03"
-        title="Featured Projects"
-        subtitle="Practical experience through development and security projects."
+        title="프로젝트"
+        subtitle="보안 프로젝트 목록입니다."
       />
 
       <div className="projects-list">
@@ -331,12 +331,11 @@ function Contact() {
       <SectionTitle
         number="05"
         title="Contact"
-        subtitle="Let's connect and build something secure."
       />
 
       <div className="contact-card">
-        <h3>Thank you for visiting.</h3>
-        <p>보안 엔지니어로 성장하기 위한 여정을 기록합니다.</p>
+        <h3>방문해 주셔서 감사합니다.</h3>
+        <p>저의 보안 엔지니어 성장 여정을 기록합니다.</p>
 
         <div className="contact-links">
           <a href={profile.github} target="_blank" rel="noreferrer">
