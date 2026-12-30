@@ -1,6 +1,5 @@
-
 import {
-  Github,
+  GitBranch,
   Mail,
   Menu,
   X,
@@ -82,7 +81,7 @@ function Sidebar({ active, onNavigate, open, setOpen }) {
           </div>
 
           <a href={profile.github} target="_blank" rel="noreferrer">
-            <Github size={18} /> GitHub
+            <GitBranch size={18} /> GitHub
           </a>
           <a href={`mailto:${profile.email}`}>
             <Mail size={18} /> Email
@@ -341,7 +340,7 @@ function Contact() {
 
         <div className="contact-links">
           <a href={profile.github} target="_blank" rel="noreferrer">
-            <Github /> GitHub <ArrowUpRight size={16} />
+            <GitBranch /> GitHub <ArrowUpRight size={16} />
           </a>
           <a href={`mailto:${profile.email}`}>
             <Mail /> {profile.email} <ArrowUpRight size={16} />
