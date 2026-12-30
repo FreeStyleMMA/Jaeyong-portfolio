@@ -302,9 +302,10 @@ function Projects() {
             <div className="project-meta">
               <span>{project.period}</span>
               <span className="project-status">{project.status}</span>
-              <a href={project.link} aria-label="프로젝트 상세 보기">
-                <P> 프로젝트 상세 보기 </P><ArrowUpRight size={22} />
-              </a>
+             <a href={project.link} aria-label="프로젝트 상세 보기">
+  <span>프로젝트 상세 보기</span>
+  <ArrowUpRight size={22} />
+</a>
             </div>
           </article>
         ))}
